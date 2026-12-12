@@ -41,6 +41,8 @@ I value strong fundamentals, deliberate experimentation and software that is mai
 **Languages & data**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
@@ -56,6 +58,59 @@ I value strong fundamentals, deliberate experimentation and software that is mai
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+*The toolkit reflects technologies I use and am actively expanding my knowledge of; it is not a claim of equal proficiency in every tool.*
+
+## Self-development roadmap
+
+A long-term learning plan focused on building deep technical foundations and applying them through substantial projects.
+
+### 1. Mathematics, statistics & scientific computing
+
+- Probability theory, distributions and statistical inference.
+- Linear algebra, calculus, optimisation and numerical methods.
+- Hypothesis testing, experimental design and Bayesian statistics.
+- Scientific programming with Python, **R and Julia**.
+
+### 2. Data science, machine learning & AI
+
+- Exploratory data analysis, feature engineering and statistical learning.
+- Supervised and unsupervised machine learning.
+- Model evaluation, interpretability and responsible AI.
+- Deep learning: neural networks, CNNs, RNNs and modern architectures.
+- Time-series analysis, forecasting and anomaly detection.
+
+### 3. Causal reasoning & complex systems
+
+- **Causal inference:** causal graphs, confounding, identification, treatment effects and counterfactual reasoning.
+- Bayesian modelling and probabilistic reasoning.
+- **Agent-based modelling:** agent behaviour, interactions, emergent outcomes and scenario analysis.
+- Simulation, sensitivity analysis and model validation.
+- Applying these methods to economic and other complex real-world systems.
+
+### 4. Data engineering & infrastructure
+
+- Advanced SQL, database design, indexing and query optimisation.
+- Data pipelines, ETL/ELT, orchestration and data quality.
+- Data warehousing, distributed processing and streaming systems.
+- Working with APIs, web data and alternative data sources.
+
+### 5. Production-grade software & systems engineering
+
+- Advanced Python, software design, data structures and algorithms.
+- Backend architecture, API design, authentication and database integration.
+- Testing, security, observability, performance and reliability.
+- Docker, Linux, CI/CD, deployment and infrastructure fundamentals.
+- Further systems programming with **Rust and C++**.
+
+### 6. Applied projects & research
+
+- Build end-to-end data and machine-learning systems.
+- Develop reproducible experiments and document technical decisions.
+- Apply causal inference and agent-based modelling to the World Economic Intelligence Platform.
+- Strengthen mathematical and research foundations for possible postgraduate study in Data Science and AI.
+
+*This roadmap represents intended learning and future development—not completed qualifications or a claim of current mastery. It will evolve as projects and priorities develop.*
 
 ## Current direction
 
