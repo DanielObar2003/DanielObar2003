@@ -1,13 +1,10 @@
 <div align="center">
 
-# Obar Daniel
+<img src="assets/profile-banner.svg" alt="Obar Daniel — Data, Intelligence and Engineering" width="100%"/>
 
 ### Building intelligent systems through data, mathematics, and software engineering.
 
 <p>
-  <a href="https://github.com/DanielObar2003">
-    <img src="https://img.shields.io/badge/GitHub-DanielObar2003-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
   <img src="https://img.shields.io/badge/Focus-Data%20Science%20%7C%20AI%20%7C%20Backend-2563EB?style=for-the-badge" alt="Focus"/>
   <img src="https://img.shields.io/badge/Based%20in-Uganda-111827?style=for-the-badge" alt="Based in Uganda"/>
 </p>
@@ -30,12 +27,14 @@ I value strong fundamentals, deliberate experimentation and software that is mai
 
 ## Selected work
 
-| Project | What it explores | Technologies |
+| Project | What it explores | Technologies / status |
 |---|---|---|
-| **AgroPal** | An agricultural marketplace connecting farmers, buyers and logistics participants. | FastAPI, React, PostgreSQL |
-| **World Economic Intelligence Platform** | An applied research direction combining alternative data, causal inference and agent-based modelling to study economic scenarios. | Data science, causal inference, ABM |
-| **AetherMinds** | A mathematical intelligence-engine concept exploring computational modelling and simulation. | Python, mathematics, scientific computing |
-| **Data Science Repository** | Hands-on exercises in data cleaning, transformation and exploratory data preparation. | Python, Pandas, NumPy, Jupyter |
+| [**AgroPal**](https://github.com/DanielObar2003/AgroPal-Frontend) | An agricultural marketplace connecting farmers, buyers and logistics participants. | FastAPI, React, PostgreSQL · In development |
+| **World Economic Intelligence Platform** | Research direction combining alternative data, causal inference and agent-based modelling to study economic scenarios. | Data science, causal inference, ABM · Research/design |
+| **AetherMinds** | A mathematical intelligence-engine concept exploring computational modelling and simulation. | Python, mathematics, scientific computing · Concept |
+| [**Data Science Repository**](https://github.com/DanielObar2003/Data-Science-repository) | Hands-on exercises in data cleaning, transformation and exploratory data preparation. | Python, Pandas, NumPy, Jupyter |
+
+**Explore:** [Project showcases and architecture notes](showcases/README.md) · [Engineering principles](showcases/engineering-principles.md)
 
 ## Technical toolkit
 
