@@ -2,6 +2,8 @@
 
 <img src="assets/profile-banner.svg" alt="Obar Daniel — Data, Intelligence and Engineering" width="100%"/>
 
+<img src="assets/repository-icon.svg" alt="Daniel Obar profile repository icon" width="88"/>
+
 ### Building intelligent systems through data, mathematics, and software engineering.
 
 <p>
@@ -45,6 +47,7 @@ I value strong fundamentals, deliberate experimentation and software that is mai
 ![Julia](https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 **Backend & frontend**
 
@@ -97,7 +100,7 @@ A long-term learning plan focused on building deep technical foundations and app
 
 ### 5. Production-grade software & systems engineering
 
-- Advanced Python, software design, data structures and algorithms.
+- Advanced Python, JavaScript and TypeScript; software design, data structures and algorithms.
 - Backend architecture, API design, authentication and database integration.
 - Testing, security, observability, performance and reliability.
 - Docker, Linux, CI/CD, deployment and infrastructure fundamentals.
