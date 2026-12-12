@@ -118,9 +118,22 @@ A long-term learning plan focused on building deep technical foundations and app
 - Building data-driven applications and learning through real projects.
 - Exploring causal inference and agent-based modelling for complex systems.
 
-## Find me
+## Connect with me
 
-<a href="https://github.com/DanielObar2003">GitHub — DanielObar2003</a>
+<p align="left">
+  <a href="https://www.linkedin.com/in/daniel-obar" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn"/>
+  </a>
+  <a href="mailto:obardaniel6@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me with Gmail"/>
+  </a>
+  <a href="https://github.com/DanielObar2003">
+    <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow my work on GitHub"/>
+  </a>
+</p>
+
+**Email:** [obardaniel6@gmail.com](mailto:obardaniel6@gmail.com)  
+**LinkedIn:** [linkedin.com/in/daniel-obar](https://www.linkedin.com/in/daniel-obar)
 
 ---
 
