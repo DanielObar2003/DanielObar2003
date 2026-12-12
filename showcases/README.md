@@ -30,12 +30,15 @@ flowchart LR
 - **Integrations:** Mapping, payments and messaging are external boundaries and must be configured and tested independently.
 - **Security:** Private credentials belong in server-side environment configuration. Browser-exposed `VITE_*` variables are public.
 
-### Current engineering priorities
+### Current engineering baseline
 
-1. Validate API contracts and request/response schemas.
-2. Add automated tests for business rules and database operations.
-3. Document local development, migrations and deployment configuration.
-4. Add structured logging, health checks and operational monitoring as the service matures.
+- Backend CI currently passes 39 tests and Python compilation.
+- Frontend CI performs a clean `npm ci`, ESLint validation and a Vite production build.
+- Database configuration requires `DATABASE_URL`; the health endpoint reports database and Redis state.
+- The frontend still has 24 non-blocking React Hooks / Fast Refresh lint warnings and needs dedicated behaviour tests.
+- Credential rotation and historical secret removal remain release-readiness requirements.
+
+**Detailed milestone plan:** [AgroPal Engineering Roadmap](agropal-engineering-roadmap.md)
 
 ## World Economic Intelligence Platform (WEIP)
 
