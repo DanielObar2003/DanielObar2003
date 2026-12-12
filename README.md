@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Obar Daniel — Data, Intelligence and Engineering" width="100%"/>### Building intelligent systems through data, mathematics, and software engineering.
+<img src="assets/profile-banner.svg" alt="Obar Daniel — Data, Intelligence and Engineering" width="100%"/>Building intelligent systems through data, mathematics, and software engineering.
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Data%20Science%20%7C%20AI%20%7C%20Backend-2563EB?style=for-the-badge" alt="Focus"/>
